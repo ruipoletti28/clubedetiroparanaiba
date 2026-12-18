@@ -18,6 +18,11 @@
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "redirects": [
       {
+        "source": "/assets/archives/agenda.pdf",
+        "destination": "/assets/archives/Calendario_Tiro_Nacional_2026.pdf",
+        "type": 301
+      },
+      {
         "source": "/assets/archives/Regulamento_Abate.pdf",
         "destination": "/regulamentos.html",
         "type": 301
